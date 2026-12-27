@@ -1,0 +1,30 @@
+{
+    "random_seed": 42,
+    "feature_directory": "data/processed/nlp",
+    "models_directory": "models",
+    "reports_directory": "reports",
+    "selection_metric": "macro_f1",
+    "class_names": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ],
+    "models": {
+        "multinomial_nb": {
+            "alpha": [0.1, 0.5, 1.0]
+        },
+        "complement_nb": {
+            "alpha": [0.1, 0.5, 1.0]
+        },
+        "logistic_regression": {
+            "C": [0.5, 1.0, 2.0, 5.0],
+            "class_weight": [null, "balanced"],
+            "max_iter": 1000
+        },
+        "linear_svm": {
+            "C": [0.1, 0.5, 1.0, 2.0],
+            "class_weight": [null, "balanced"],
+            "max_iter": 10000
+        }
+    }
+}

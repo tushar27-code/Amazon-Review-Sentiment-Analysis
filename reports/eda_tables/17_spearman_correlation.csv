@@ -1,0 +1,5 @@
+﻿,rating,word_count,character_count,helpful_votes
+rating,1.0,0.074,0.075,-0.085
+word_count,0.074,1.0,0.997,0.321
+character_count,0.075,0.997,1.0,0.325
+helpful_votes,-0.085,0.321,0.325,1.0

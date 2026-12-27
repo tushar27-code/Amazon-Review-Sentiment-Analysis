@@ -1,0 +1,60 @@
+{
+    "evaluation_status": "COMPLETED",
+    "model": "Logistic Regression",
+    "test_reviews": 2991,
+    "test_unique_products": 2727,
+    "tfidf_features": 30000,
+    "correct_predictions": 2318,
+    "incorrect_predictions": 673,
+    "test_metrics": {
+        "accuracy": 0.774991641591441,
+        "balanced_accuracy": 0.7525753466220776,
+        "macro_precision": 0.7452210466555953,
+        "macro_recall": 0.7525753466220776,
+        "macro_f1": 0.7460780244805391,
+        "weighted_f1": 0.7813076924046702,
+        "macro_roc_auc": 0.9091879742318575,
+        "macro_average_precision": 0.8054981175127858,
+        "log_loss": 0.5730841755867004
+    },
+    "classwise_metrics": {
+        "Negative": {
+            "precision": 0.8416523235800344,
+            "recall": 0.7725118483412322,
+            "f1-score": 0.8056013179571664,
+            "support": 1266.0
+        },
+        "Neutral": {
+            "precision": 0.5080862533692723,
+            "recall": 0.6314907872696818,
+            "f1-score": 0.5631067961165048,
+            "support": 597.0
+        },
+        "Positive": {
+            "precision": 0.8859245630174793,
+            "recall": 0.8537234042553191,
+            "f1-score": 0.8695259593679459,
+            "support": 1128.0
+        }
+    },
+    "validation_accuracy": 0.7825800065984824,
+    "validation_macro_f1": 0.7462815876196333,
+    "training_test_accuracy_gap": 0.14219292265194683,
+    "validation_test_macro_f1_gap": 0.00020356313909419832,
+    "average_prediction_confidence": 0.6873795390129089,
+    "multiclass_brier_score": 0.3243660436986644,
+    "expected_calibration_error": 0.08911194365106669,
+    "prediction_seconds": 0.024969999998575076,
+    "model_retrained_on_test": false,
+    "probabilities_recalibrated": false,
+    "generated_figures": 13,
+    "generated_tables": 11,
+    "duration_minutes": 0.09,
+    "limitations": [
+        "Rating-derived sentiment labels",
+        "Historical quota-based dataset",
+        "Neutral sentiment ambiguity",
+        "Probabilities not independently calibrated",
+        "Feature coefficients are associations, not causes"
+    ]
+}

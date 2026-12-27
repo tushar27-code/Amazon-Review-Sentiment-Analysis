@@ -1,0 +1,106 @@
+{
+    "project": "Amazon Review Sentiment Analysis System",
+    "model": "Logistic Regression",
+    "cleaned_reviews": 19864,
+    "test_accuracy": 0.774991641591441,
+    "test_macro_f1": 0.7460780244805391,
+    "automated_tests": {
+        "total": 85,
+        "passed": 85,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "duration_seconds": 54.45
+    },
+    "performance": {
+        "single_prediction_mean_ms": 0.7554066666974298,
+        "maximum_tested_batch": 10000,
+        "batch_results": [
+            {
+                "batch_size": 100,
+                "successful_predictions": 100,
+                "unsuccessful_predictions": 0,
+                "flagged_reviews": 43,
+                "average_seconds": 0.036729100001442326,
+                "minimum_seconds": 0.0328274000021338,
+                "maximum_seconds": 0.04318790000252193,
+                "reviews_per_second": 2722.6368191998463,
+                "milliseconds_per_review": 0.3672910000144233,
+                "success_percentage": 100.0
+            },
+            {
+                "batch_size": 500,
+                "successful_predictions": 500,
+                "unsuccessful_predictions": 0,
+                "flagged_reviews": 228,
+                "average_seconds": 0.19506590000067567,
+                "minimum_seconds": 0.157590099999652,
+                "maximum_seconds": 0.24227439999958733,
+                "reviews_per_second": 2563.2363216649765,
+                "milliseconds_per_review": 0.39013180000135134,
+                "success_percentage": 100.0
+            },
+            {
+                "batch_size": 1000,
+                "successful_predictions": 1000,
+                "unsuccessful_predictions": 0,
+                "flagged_reviews": 465,
+                "average_seconds": 0.3686272000001433,
+                "minimum_seconds": 0.3482232999995176,
+                "maximum_seconds": 0.40941160000147647,
+                "reviews_per_second": 2712.7678044365994,
+                "milliseconds_per_review": 0.3686272000001433,
+                "success_percentage": 100.0
+            },
+            {
+                "batch_size": 5000,
+                "successful_predictions": 5000,
+                "unsuccessful_predictions": 0,
+                "flagged_reviews": 2348,
+                "average_seconds": 1.6853862666672892,
+                "minimum_seconds": 1.5937344000012672,
+                "maximum_seconds": 1.7643395000013697,
+                "reviews_per_second": 2966.678973768478,
+                "milliseconds_per_review": 0.33707725333345784,
+                "success_percentage": 100.0
+            },
+            {
+                "batch_size": 10000,
+                "successful_predictions": 10000,
+                "unsuccessful_predictions": 0,
+                "flagged_reviews": 4687,
+                "average_seconds": 3.050258099998852,
+                "minimum_seconds": 3.0061324999987846,
+                "maximum_seconds": 3.1345949999995355,
+                "reviews_per_second": 3278.4110957704743,
+                "milliseconds_per_review": 0.3050258099998852,
+                "success_percentage": 100.0
+            }
+        ]
+    },
+    "system_checks_passed": 20,
+    "total_system_checks": 20,
+    "verification_status": "PASSED",
+    "checks": {
+        "Application verification passed": true,
+        "All 22 application checks passed": true,
+        "Correct cleaned dataset size": true,
+        "Final model evaluation completed": true,
+        "Independent test dataset verified": true,
+        "Model not retrained on test": true,
+        "Automated tests executed": true,
+        "No failed tests": true,
+        "No test execution errors": true,
+        "No skipped tests": true,
+        "All automated tests passed": true,
+        "Prediction engine tests executed": true,
+        "Business analytics tests executed": true,
+        "Frontend tests executed": true,
+        "Performance benchmark completed": true,
+        "All benchmark sizes tested": true,
+        "Maximum tested batch is 10000": true,
+        "Benchmark row counts reconciled": true,
+        "Benchmark throughput valid": true,
+        "Benchmark figures generated": true
+    }
+}

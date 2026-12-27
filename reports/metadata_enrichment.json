@@ -1,0 +1,11 @@
+{
+    "total_reviews": 20000,
+    "unique_parent_products": 18298,
+    "matched_category_product_pairs": 11289,
+    "matched_reviews": 12791,
+    "unmatched_reviews": 7209,
+    "metadata_coverage_percentage": 63.95,
+    "missing_product_names": 7210,
+    "duration_minutes": 54.97,
+    "output_file": "C:\\projects\\amazon_review_sentiment_analysis\\data\\processed\\amazon_reviews_enriched.csv"
+}

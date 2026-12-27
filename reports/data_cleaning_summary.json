@@ -1,0 +1,45 @@
+{
+    "original_reviews": 20000,
+    "cleaned_reviews": 19864,
+    "excluded_reviews": 136,
+    "retention_percentage": 99.32,
+    "cleaned_columns": 26,
+    "missing_product_names": 7174,
+    "language_distribution": {
+        "en": 19002,
+        "undetermined": 873,
+        "af": 31,
+        "es": 21,
+        "da": 11,
+        "de": 11,
+        "no": 9,
+        "ro": 8,
+        "nl": 5,
+        "tl": 4,
+        "fr": 4,
+        "et": 4,
+        "vi": 4,
+        "ca": 3,
+        "sv": 1,
+        "sq": 1,
+        "pl": 1,
+        "cy": 1,
+        "cs": 1,
+        "id": 1,
+        "it": 1,
+        "hu": 1,
+        "fi": 1,
+        "sl": 1
+    },
+    "exclusion_reasons": {
+        "Detected non-English review": 125,
+        "Insufficient words": 10,
+        "Duplicate cleaned text": 1
+    },
+    "sentiment_distribution": {
+        "Positive": 7950,
+        "Negative": 7933,
+        "Neutral": 3981
+    },
+    "duration_minutes": 0.75
+}

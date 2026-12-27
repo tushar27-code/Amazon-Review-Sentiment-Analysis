@@ -1,0 +1,24 @@
+{
+    "total_reviews": 19860,
+    "vocabulary_size": 30000,
+    "checks_passed": 15,
+    "total_checks": 15,
+    "verification_status": "PASSED",
+    "checks": {
+        "Total records reconciled": true,
+        "Original records reconciled": true,
+        "Unique review IDs": true,
+        "Unique normalized texts": true,
+        "No empty NLP text": true,
+        "No product overlap": true,
+        "Three classes in every split": true,
+        "Feature rows match dataset rows": true,
+        "Label counts match dataset rows": true,
+        "Labels aligned with CSV datasets": true,
+        "Feature dimensions consistent": true,
+        "All feature values finite": true,
+        "TF-IDF values nonnegative": true,
+        "Vectorizer vocabulary valid": true,
+        "Saved vectorizer transformation consistent": true
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "raw_reviews": 20000,
+    "cleaned_reviews": 19864,
+    "excluded_reviews": 136,
+    "checks_passed": 16,
+    "total_checks": 16,
+    "verification_status": "PASSED",
+    "checks": {
+        "Enrichment preserved raw review count": true,
+        "Cleaning records reconciled": true,
+        "Unique review IDs": true,
+        "No duplicate cleaned review texts": true,
+        "No empty cleaned text": true,
+        "Minimum character length": true,
+        "Minimum word count": true,
+        "Valid review ratings": true,
+        "Correct sentiment mapping": true,
+        "Three sentiment classes retained": true,
+        "Five categories retained": true,
+        "Valid review dates": true,
+        "Accepted language values": true,
+        "No empty model input": true,
+        "Original review text preserved": true,
+        "No overlap between retained and excluded IDs": true
+    }
+}

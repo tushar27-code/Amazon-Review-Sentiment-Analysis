@@ -1,0 +1,21 @@
+{
+    "input_file": "data/raw/amazon_reviews_raw.csv",
+    "output_file": "data/processed/amazon_reviews_cleaned.csv",
+    "random_seed": 42,
+    "target_language": "en",
+    "minimum_review_characters": 10,
+    "minimum_review_words": 2,
+    "language_detection_minimum_words": 5,
+    "remove_duplicate_reviews": true,
+    "remove_html_tags": true,
+    "normalize_whitespace": true,
+    "preserve_negations": true,
+    "preserve_original_review_text": true,
+    "preserve_emojis": true,
+    "manual_audit_sample_size": 150,
+    "sentiment_classes": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ]
+}

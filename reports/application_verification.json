@@ -1,0 +1,32 @@
+{
+    "application": "Amazon Review Sentiment Analysis System",
+    "model": "Logistic Regression",
+    "dataset_reviews": 19864,
+    "checks_passed": 22,
+    "total_checks": 22,
+    "verification_status": "PASSED",
+    "checks": {
+        "Streamlit application file exists": true,
+        "Streamlit configuration exists": true,
+        "Review dataset loaded": true,
+        "Five product categories available": true,
+        "Business KPI totals correct": true,
+        "Sentiment totals reconciled": true,
+        "Category totals reconciled": true,
+        "Historical trends available": true,
+        "Product analysis available": true,
+        "Category filter working": true,
+        "Single prediction valid": true,
+        "Single probability sum valid": true,
+        "Empty single review handled": true,
+        "Batch row count preserved": true,
+        "Three batch predictions successful": true,
+        "Batch probabilities valid": true,
+        "Empty batch review handled": true,
+        "Empty batch review flagged": true,
+        "Single and batch predictions consistent": true,
+        "Single and batch confidence consistent": true,
+        "Evaluation reports available": true,
+        "All evaluation visualizations available": true
+    }
+}

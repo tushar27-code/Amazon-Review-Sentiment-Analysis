@@ -1,0 +1,22 @@
+{
+    "dataset_name": "McAuley-Lab/Amazon-Reviews-2023",
+    "base_url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/raw/review_categories/",
+    "reviews_per_category": 4000,
+    "random_seed": 42,
+    "max_reviews_per_product": 50,
+    "minimum_review_length": 10,
+    "maximum_records_scanned_per_category": 200000,
+    "sentiment_targets": {
+        "Positive": 1600,
+        "Neutral": 800,
+        "Negative": 1600
+    },
+    "categories": [
+        "Electronics",
+        "Home_and_Kitchen",
+        "All_Beauty",
+        "Clothing_Shoes_and_Jewelry",
+        "Office_Products"
+    ],
+    "output_file": "data/raw/amazon_reviews_raw.csv"
+}

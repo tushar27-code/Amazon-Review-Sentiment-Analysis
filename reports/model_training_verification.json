@@ -1,0 +1,25 @@
+{
+    "best_model": "Logistic Regression",
+    "validation_accuracy": 0.7825800065984824,
+    "validation_macro_f1": 0.7462815876196333,
+    "checks_passed": 15,
+    "total_checks": 15,
+    "verification_status": "PASSED",
+    "checks": {
+        "Training completed": true,
+        "All model files available": true,
+        "Five model families trained": true,
+        "All 23 experiments completed": true,
+        "Best model selected correctly": true,
+        "Correct feature dimensions": true,
+        "Correct sentiment classes": true,
+        "Prediction count correct": true,
+        "Predicted labels valid": true,
+        "Saved accuracy reproducible": true,
+        "Saved macro F1 reproducible": true,
+        "Outperforms dummy baseline": true,
+        "Test dataset remains reserved": true,
+        "All five visualizations generated": true,
+        "Saved predictions reproducible": true
+    }
+}

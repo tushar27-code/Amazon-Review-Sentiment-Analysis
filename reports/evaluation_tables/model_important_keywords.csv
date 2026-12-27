@@ -1,0 +1,121 @@
+sentiment,rank,keyword,coefficient,direction
+Negative,1,not,5.025198459625244,supports_class
+Negative,2,two stars,3.3505544662475586,supports_class
+Negative,3,waste,2.5061376094818115,supports_class
+Negative,4,one star,2.390868663787842,supports_class
+Negative,5,poor,2.3863980770111084,supports_class
+Negative,6,no,2.3612208366394043,supports_class
+Negative,7,disappointed,2.339355945587158,supports_class
+Negative,8,useless,2.231598377227783,supports_class
+Negative,9,not work,2.214989185333252,supports_class
+Negative,10,junk,2.213066577911377,supports_class
+Negative,11,terrible,2.1081619262695312,supports_class
+Negative,12,horrible,2.094168186187744,supports_class
+Negative,13,not worth,2.0232250690460205,supports_class
+Negative,14,cheap,2.0208899974823,supports_class
+Negative,15,two,1.9789313077926636,supports_class
+Negative,16,star,1.9465361833572388,supports_class
+Negative,17,even,1.936587929725647,supports_class
+Negative,18,does not,1.8827369213104248,supports_class
+Negative,19,very disappointed,1.853041648864746,supports_class
+Negative,20,can not,1.841457724571228,supports_class
+Negative,1,great,-4.299030303955078,opposes_class
+Negative,2,nice,-3.7341692447662354,opposes_class
+Negative,3,love,-2.9855897426605225,opposes_class
+Negative,4,perfect,-2.8181307315826416,opposes_class
+Negative,5,but,-2.535658121109009,opposes_class
+Negative,6,three stars,-2.5307672023773193,opposes_class
+Negative,7,good,-2.3625006675720215,opposes_class
+Negative,8,well,-2.2593600749969482,opposes_class
+Negative,9,my,-2.1394951343536377,opposes_class
+Negative,10,works,-2.010456085205078,opposes_class
+Negative,11,easy,-1.860643744468689,opposes_class
+Negative,12,beautiful,-1.8407199382781982,opposes_class
+Negative,13,easy to,-1.8314220905303955,opposes_class
+Negative,14,sturdy,-1.7837834358215332,opposes_class
+Negative,15,i like,-1.6742702722549438,opposes_class
+Negative,16,i,-1.591094732284546,opposes_class
+Negative,17,not too,-1.580976963043213,opposes_class
+Negative,18,is a,-1.5765775442123413,opposes_class
+Negative,19,best,-1.5448014736175537,opposes_class
+Negative,20,some,-1.502416729927063,opposes_class
+Neutral,1,but,5.60944938659668,supports_class
+Neutral,2,three stars,4.5057373046875,supports_class
+Neutral,3,okay,3.5287656784057617,supports_class
+Neutral,4,ok,3.299997091293335,supports_class
+Neutral,5,not,2.998016119003296,supports_class
+Neutral,6,3 stars,2.8166568279266357,supports_class
+Neutral,7,three,2.693129777908325,supports_class
+Neutral,8,however,2.1998839378356934,supports_class
+Neutral,9,is,2.1030993461608887,supports_class
+Neutral,10,small,1.7737057209014893,supports_class
+Neutral,11,fair,1.7717605829238892,supports_class
+Neutral,12,though,1.7376610040664673,supports_class
+Neutral,13,but the,1.528836727142334,supports_class
+Neutral,14,so so,1.525526762008667,supports_class
+Neutral,15,battery,1.5084600448608398,supports_class
+Neutral,16,still,1.4308744668960571,supports_class
+Neutral,17,eh,1.422771692276001,supports_class
+Neutral,18,not very,1.4215415716171265,supports_class
+Neutral,19,3,1.3647174835205078,supports_class
+Neutral,20,meh,1.3517714738845825,supports_class
+Neutral,1,two stars,-2.0704989433288574,opposes_class
+Neutral,2,repeated_exclamation,-1.8496452569961548,opposes_class
+Neutral,3,great,-1.7751944065093994,opposes_class
+Neutral,4,one star,-1.6476999521255493,opposes_class
+Neutral,5,this,-1.639762282371521,opposes_class
+Neutral,6,these,-1.5680463314056396,opposes_class
+Neutral,7,five stars,-1.5239452123641968,opposes_class
+Neutral,8,star,-1.4885138273239136,opposes_class
+Neutral,9,five,-1.468510389328003,opposes_class
+Neutral,10,ever,-1.3223042488098145,opposes_class
+Neutral,11,what a,-1.314188003540039,opposes_class
+Neutral,12,never,-1.2968473434448242,opposes_class
+Neutral,13,love,-1.2940874099731445,opposes_class
+Neutral,14,junk,-1.2859725952148438,opposes_class
+Neutral,15,perfect,-1.2731544971466064,opposes_class
+Neutral,16,highly,-1.2550275325775146,opposes_class
+Neutral,17,four,-1.2403500080108643,opposes_class
+Neutral,18,card,-1.2289526462554932,opposes_class
+Neutral,19,am very,-1.1978719234466553,opposes_class
+Neutral,20,he,-1.1711171865463257,opposes_class
+Positive,1,great,6.074224948883057,supports_class
+Positive,2,love,4.27967643737793,supports_class
+Positive,3,perfect,4.09128475189209,supports_class
+Positive,4,nice,3.439429998397827,supports_class
+Positive,5,beautiful,2.973454713821411,supports_class
+Positive,6,five stars,2.8218517303466797,supports_class
+Positive,7,easy,2.6588871479034424,supports_class
+Positive,8,my,2.561248302459717,supports_class
+Positive,9,good,2.5119645595550537,supports_class
+Positive,10,five,2.3862035274505615,supports_class
+Positive,11,well,2.087808609008789,supports_class
+Positive,12,not too,2.077974319458008,supports_class
+Positive,13,works,2.0448508262634277,supports_class
+Positive,14,he,1.9941426515579224,supports_class
+Positive,15,four stars,1.9389680624008179,supports_class
+Positive,16,awesome,1.932760238647461,supports_class
+Positive,17,excellent,1.9320417642593384,supports_class
+Positive,18,comfortable,1.931348204612732,supports_class
+Positive,19,highly,1.9160007238388062,supports_class
+Positive,20,perfectly,1.8747066259384155,supports_class
+Positive,1,not,-8.023211479187012,opposes_class
+Positive,2,disappointed,-3.4071803092956543,opposes_class
+Positive,3,but,-3.0737903118133545,opposes_class
+Positive,4,cheap,-2.7284352779388428,opposes_class
+Positive,5,however,-2.522015333175659,opposes_class
+Positive,6,small,-2.262207269668579,opposes_class
+Positive,7,not work,-2.2358975410461426,opposes_class
+Positive,8,is not,-2.0866539478302,opposes_class
+Positive,9,okay,-2.0780029296875,opposes_class
+Positive,10,but the,-2.0346713066101074,opposes_class
+Positive,11,thin,-2.017500162124634,opposes_class
+Positive,12,three stars,-1.9749701023101807,opposes_class
+Positive,13,disappointing,-1.9522278308868408,opposes_class
+Positive,14,returned,-1.9518253803253174,opposes_class
+Positive,15,poor,-1.9319583177566528,opposes_class
+Positive,16,ok,-1.835740566253662,opposes_class
+Positive,17,too,-1.8280067443847656,opposes_class
+Positive,18,two,-1.8228600025177002,opposes_class
+Positive,19,unfortunately,-1.8228399753570557,opposes_class
+Positive,20,after,-1.785778522491455,opposes_class

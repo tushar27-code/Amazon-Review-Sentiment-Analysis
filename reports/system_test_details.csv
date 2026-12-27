@@ -1,0 +1,86 @@
+module,test,status,duration_seconds
+tests.test_business_analytics,test_dataset_size,PASSED,0.16
+tests.test_business_analytics,test_unique_review_ids,PASSED,0.009
+tests.test_business_analytics,test_category_count,PASSED,0.003
+tests.test_business_analytics,test_sentiment_classes,PASSED,0.033
+tests.test_business_analytics,test_valid_ratings,PASSED,0.004
+tests.test_business_analytics,test_valid_review_dates,PASSED,0.002
+tests.test_business_analytics,test_valid_helpful_votes,PASSED,0.002
+tests.test_business_analytics,test_kpi_total,PASSED,0.011
+tests.test_business_analytics,test_kpi_unique_products,PASSED,0.009
+tests.test_business_analytics,test_kpi_average_rating,PASSED,0.008
+tests.test_business_analytics,test_kpi_sentiment_counts,PASSED,0.008
+tests.test_business_analytics,test_expected_sentiment_counts,PASSED,0.004
+tests.test_business_analytics,test_verified_percentage,PASSED,0.006
+tests.test_business_analytics,test_sentiment_distribution,PASSED,0.008
+tests.test_business_analytics,test_category_summary_total,PASSED,0.036
+tests.test_business_analytics,test_category_sentiment_reconciliation,PASSED,0.031
+tests.test_business_analytics,test_category_chart_reshape,PASSED,0.034
+tests.test_business_analytics,test_yearly_trend_total,PASSED,0.01
+tests.test_business_analytics,test_product_minimum_reviews[2],PASSED,5.939
+tests.test_business_analytics,test_product_minimum_reviews[5],PASSED,5.626
+tests.test_business_analytics,test_product_minimum_reviews[10],PASSED,5.769
+tests.test_business_analytics,test_product_negative_percentage,PASSED,8.086
+tests.test_business_analytics,test_category_filter,PASSED,0.03
+tests.test_business_analytics,test_sentiment_filter[Negative],PASSED,0.035
+tests.test_business_analytics,test_sentiment_filter[Neutral],PASSED,0.026
+tests.test_business_analytics,test_sentiment_filter[Positive],PASSED,0.036
+tests.test_business_analytics,test_verified_filter,PASSED,0.044
+tests.test_business_analytics,test_date_range_filter,PASSED,0.064
+tests.test_business_analytics,test_combined_filters,PASSED,0.044
+tests.test_business_analytics,test_empty_filter_result,PASSED,0.013
+tests.test_business_analytics,test_empty_dataset_kpis,PASSED,0.007
+tests.test_business_analytics,test_filter_preserves_original_data,PASSED,0.019
+tests.test_prediction_engine,test_model_loaded,PASSED,1.924
+tests.test_prediction_engine,test_vectorizer_loaded,PASSED,0.002
+tests.test_prediction_engine,test_feature_dimensions,PASSED,0.003
+tests.test_prediction_engine,test_model_classes,PASSED,0.002
+tests.test_prediction_engine,test_valid_review_prediction[Amazing quality and excellent value.],PASSED,0.039
+tests.test_prediction_engine,test_valid_review_prediction[Terrible product and waste of money.],PASSED,0.005
+tests.test_prediction_engine,test_valid_review_prediction[It works but could be better.],PASSED,0.005
+tests.test_prediction_engine,test_valid_review_prediction[I love the design but dislike the quality.],PASSED,0.003
+tests.test_prediction_engine,test_valid_review_prediction[This product is not good.],PASSED,0.004
+tests.test_prediction_engine,test_valid_review_prediction[Excellent quality! \U0001f60a],PASSED,0.004
+tests.test_prediction_engine,test_valid_review_prediction[<p>This is a great product.</p>],PASSED,0.004
+tests.test_prediction_engine,test_valid_review_prediction[GREAT PRODUCT AND AMAZING QUALITY.],PASSED,0.004
+tests.test_prediction_engine,test_valid_review_prediction[   Good product with excellent quality.   ],PASSED,0.004
+tests.test_prediction_engine,test_valid_review_prediction[review9],PASSED,0.009
+tests.test_prediction_engine,test_empty_review_rejected[],PASSED,0.002
+tests.test_prediction_engine,test_empty_review_rejected[ ],PASSED,0.002
+tests.test_prediction_engine,test_empty_review_rejected[     ],PASSED,0.003
+tests.test_prediction_engine,test_empty_review_rejected[\n\t],PASSED,0.002
+tests.test_prediction_engine,test_empty_review_rejected[None],PASSED,0.002
+tests.test_prediction_engine,test_empty_review_rejected[nan],PASSED,0.002
+tests.test_prediction_engine,test_probability_sum,PASSED,0.003
+tests.test_prediction_engine,test_probability_range,PASSED,0.005
+tests.test_prediction_engine,test_probability_labels,PASSED,0.003
+tests.test_prediction_engine,test_confidence_matches_probability,PASSED,0.005
+tests.test_prediction_engine,test_prediction_matches_max_probability,PASSED,0.004
+tests.test_prediction_engine,test_deterministic_prediction,PASSED,0.004
+tests.test_prediction_engine,test_single_manual_review_flag,PASSED,0.006
+tests.test_prediction_engine,test_batch_row_count,PASSED,0.011
+tests.test_prediction_engine,test_batch_output_columns,PASSED,0.009
+tests.test_prediction_engine,test_batch_empty_review,PASSED,0.011
+tests.test_prediction_engine,test_batch_successful_predictions,PASSED,0.007
+tests.test_prediction_engine,test_batch_probability_sum,PASSED,0.01
+tests.test_prediction_engine,test_single_batch_consistency,PASSED,0.016
+tests.test_prediction_engine,test_batch_without_title,PASSED,0.009
+tests.test_prediction_engine,test_invalid_text_column,PASSED,0.002
+tests.test_prediction_engine,test_invalid_title_column,PASSED,0.002
+tests.test_prediction_engine,test_invalid_threshold[-0.1],PASSED,0.003
+tests.test_prediction_engine,test_invalid_threshold[1.1],PASSED,0.003
+tests.test_prediction_engine,test_threshold_flagging,PASSED,0.011
+tests.test_prediction_engine,test_original_dataframe_unchanged,PASSED,0.009
+tests.test_prediction_engine,test_batch_size_consistency,PASSED,0.02
+tests.test_streamlit_application,test_application_startup,PASSED,1.54
+tests.test_streamlit_application,test_navigation_page[Executive Overview],PASSED,0.858
+tests.test_streamlit_application,test_navigation_page[Single Prediction],PASSED,0.652
+tests.test_streamlit_application,test_navigation_page[Batch Prediction],PASSED,0.947
+tests.test_streamlit_application,test_navigation_page[Business Analytics],PASSED,7.103
+tests.test_streamlit_application,test_navigation_page[Review Explorer],PASSED,1.197
+tests.test_streamlit_application,test_navigation_page[Model Performance],PASSED,1.054
+tests.test_streamlit_application,test_navigation_page[Model Explainability],PASSED,0.733
+tests.test_streamlit_application,test_navigation_page[About Project],PASSED,0.681
+tests.test_streamlit_application,test_single_prediction_submission,PASSED,0.992
+tests.test_streamlit_application,test_business_analytics_category_filter,PASSED,8.833
+tests.test_streamlit_application,test_review_explorer_search,PASSED,1.566

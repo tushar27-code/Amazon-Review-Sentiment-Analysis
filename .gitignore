@@ -1,0 +1,73 @@
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+service_account.json
+
+# Logs
+logs/
+*.log
+
+# Datasets
+data/raw/
+data/processed/
+
+# Trained models and generated features
+*.joblib
+*.pkl
+*.npz
+*.npy
+
+# Reports containing individual review records
+reports/sentiment_label_audit.csv
+reports/sentiment_label_audit_completed.csv
+reports/validation_predictions.csv
+reports/evaluation_tables/test_predictions.csv
+reports/evaluation_tables/misclassified_reviews.csv
+
+# Local test reports
+reports/system_test_results.xml
+
+# Generated exports
+exports/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Additional customer review reports
+reports/eda_tables/11_top_helpful_reviews.csv
+
+# Detailed product-level data
+reports/eda_tables/14_all_product_statistics.csv
+reports/eda_tables/15_eligible_product_statistics.csv
+reports/eda_tables/16_top_sampled_products.csv

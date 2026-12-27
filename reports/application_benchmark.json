@@ -1,0 +1,83 @@
+{
+    "benchmark_status": "COMPLETED",
+    "operating_system": "Windows",
+    "python_version": "3.14.7",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "model": "LogisticRegression",
+    "model_loading_seconds": 1.796745199997531,
+    "single_prediction_mean_ms": 0.7554066666974298,
+    "single_prediction_median_ms": 0.7332499990297947,
+    "single_prediction_p95_ms": 0.8414549994995465,
+    "benchmark_repeats": 3,
+    "maximum_tested_batch": 10000,
+    "batch_results": [
+        {
+            "batch_size": 100,
+            "successful_predictions": 100,
+            "unsuccessful_predictions": 0,
+            "flagged_reviews": 43,
+            "average_seconds": 0.036729100001442326,
+            "minimum_seconds": 0.0328274000021338,
+            "maximum_seconds": 0.04318790000252193,
+            "reviews_per_second": 2722.6368191998463,
+            "milliseconds_per_review": 0.3672910000144233,
+            "success_percentage": 100.0
+        },
+        {
+            "batch_size": 500,
+            "successful_predictions": 500,
+            "unsuccessful_predictions": 0,
+            "flagged_reviews": 228,
+            "average_seconds": 0.19506590000067567,
+            "minimum_seconds": 0.157590099999652,
+            "maximum_seconds": 0.24227439999958733,
+            "reviews_per_second": 2563.2363216649765,
+            "milliseconds_per_review": 0.39013180000135134,
+            "success_percentage": 100.0
+        },
+        {
+            "batch_size": 1000,
+            "successful_predictions": 1000,
+            "unsuccessful_predictions": 0,
+            "flagged_reviews": 465,
+            "average_seconds": 0.3686272000001433,
+            "minimum_seconds": 0.3482232999995176,
+            "maximum_seconds": 0.40941160000147647,
+            "reviews_per_second": 2712.7678044365994,
+            "milliseconds_per_review": 0.3686272000001433,
+            "success_percentage": 100.0
+        },
+        {
+            "batch_size": 5000,
+            "successful_predictions": 5000,
+            "unsuccessful_predictions": 0,
+            "flagged_reviews": 2348,
+            "average_seconds": 1.6853862666672892,
+            "minimum_seconds": 1.5937344000012672,
+            "maximum_seconds": 1.7643395000013697,
+            "reviews_per_second": 2966.678973768478,
+            "milliseconds_per_review": 0.33707725333345784,
+            "success_percentage": 100.0
+        },
+        {
+            "batch_size": 10000,
+            "successful_predictions": 10000,
+            "unsuccessful_predictions": 0,
+            "flagged_reviews": 4687,
+            "average_seconds": 3.050258099998852,
+            "minimum_seconds": 3.0061324999987846,
+            "maximum_seconds": 3.1345949999995355,
+            "reviews_per_second": 3278.4110957704743,
+            "milliseconds_per_review": 0.3050258099998852,
+            "success_percentage": 100.0
+        }
+    ],
+    "limitations": [
+        "Measured on the local computer",
+        "Single-process sequential execution",
+        "Historical cleaned review sample",
+        "Does not include browser upload or rendering time",
+        "Successful processing does not mean correct sentiment",
+        "Maximum application upload limit not stress-tested"
+    ]
+}

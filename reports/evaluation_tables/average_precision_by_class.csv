@@ -1,0 +1,4 @@
+sentiment,average_precision
+Negative,0.9033089738098328
+Neutral,0.5658455091238825
+Positive,0.947339869604642

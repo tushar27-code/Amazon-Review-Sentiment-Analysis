@@ -1,0 +1,4 @@
+sentiment,roc_auc
+Negative,0.9282560615426884
+Neutral,0.837860984118588
+Positive,0.961446877034296

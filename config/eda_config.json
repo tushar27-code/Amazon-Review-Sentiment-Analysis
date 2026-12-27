@@ -1,0 +1,12 @@
+{
+    "input_file": "data/processed/amazon_reviews_cleaned.csv",
+    "figures_directory": "reports/figures/eda",
+    "tables_directory": "reports/eda_tables",
+    "summary_file": "reports/eda_summary.json",
+    "top_n_words": 20,
+    "top_n_products": 15,
+    "minimum_product_reviews": 5,
+    "minimum_word_document_frequency": 5,
+    "figure_dpi": 150,
+    "random_seed": 42
+}

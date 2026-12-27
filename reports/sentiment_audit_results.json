@@ -1,0 +1,62 @@
+{
+    "audited_reviews": 150,
+    "evaluable_reviews": 149,
+    "uncertain_reviews": 1,
+    "label_agreement_percentage": 75.17,
+    "cohen_kappa": 0.627,
+    "classification_report": {
+        "Negative": {
+            "precision": 0.94,
+            "recall": 0.6351351351351351,
+            "f1-score": 0.7580645161290323,
+            "support": 74.0
+        },
+        "Neutral": {
+            "precision": 0.4489795918367347,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.5569620253164557,
+            "support": 30.0
+        },
+        "Positive": {
+            "precision": 0.86,
+            "recall": 0.9555555555555556,
+            "f1-score": 0.9052631578947369,
+            "support": 45.0
+        },
+        "accuracy": 0.7516778523489933,
+        "macro avg": {
+            "precision": 0.7496598639455782,
+            "recall": 0.7746746746746748,
+            "f1-score": 0.7400965664467417,
+            "support": 149.0
+        },
+        "weighted avg": {
+            "precision": 0.8169757567456514,
+            "recall": 0.7516778523489933,
+            "f1-score": 0.762030047371176,
+            "support": 149.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            47,
+            25,
+            2
+        ],
+        [
+            3,
+            22,
+            5
+        ],
+        [
+            0,
+            2,
+            43
+        ]
+    ],
+    "label_order": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ]
+}

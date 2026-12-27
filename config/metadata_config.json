@@ -1,0 +1,14 @@
+{
+    "base_url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/raw/meta_categories/",
+    "input_file": "data/raw/amazon_reviews_raw.csv",
+    "metadata_file": "data/processed/product_metadata.csv",
+    "output_file": "data/processed/amazon_reviews_enriched.csv",
+    "maximum_records_scanned_per_category": 500000,
+    "categories": [
+        "Electronics",
+        "Home_and_Kitchen",
+        "All_Beauty",
+        "Clothing_Shoes_and_Jewelry",
+        "Office_Products"
+    ]
+}

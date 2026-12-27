@@ -1,0 +1,28 @@
+{
+    "total_reviews": 20000,
+    "total_columns": 12,
+    "unique_products": 18298,
+    "duplicate_rows": 0,
+    "duplicate_review_ids": 0,
+    "duplicate_normalized_texts": 0,
+    "dataset_size_mb": 8.99,
+    "checks_passed": 14,
+    "total_checks": 14,
+    "verification_status": "PASSED",
+    "checks": {
+        "Target review count": true,
+        "Correct category names": true,
+        "Correct reviews per category": true,
+        "Unique review IDs": true,
+        "No duplicate normalized review texts": true,
+        "Valid ratings": true,
+        "No missing review text": true,
+        "No blank review text": true,
+        "Minimum review length": true,
+        "Valid product identifiers": true,
+        "Three sentiment classes": true,
+        "Correct sentiment mapping": true,
+        "Correct category-wise sentiment targets": true,
+        "Product review limit": true
+    }
+}

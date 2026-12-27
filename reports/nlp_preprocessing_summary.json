@@ -1,0 +1,93 @@
+{
+    "original_cleaned_reviews": 19864,
+    "final_nlp_reviews": 19860,
+    "empty_reviews_removed": 0,
+    "conflicting_label_reviews_removed": 0,
+    "duplicate_reviews_removed": 4,
+    "split_method": "GroupShuffleSplit",
+    "group_column": "parent_asin",
+    "random_seed": 42,
+    "label_mapping": {
+        "Negative": 0,
+        "Neutral": 1,
+        "Positive": 2
+    },
+    "dataset_splits": {
+        "train": {
+            "reviews": 13838,
+            "percentage": 69.68,
+            "unique_products": 12723,
+            "sentiment_distribution": {
+                "Positive": 5564,
+                "Negative": 5494,
+                "Neutral": 2780
+            }
+        },
+        "validation": {
+            "reviews": 3031,
+            "percentage": 15.26,
+            "unique_products": 2727,
+            "sentiment_distribution": {
+                "Positive": 1257,
+                "Negative": 1171,
+                "Neutral": 603
+            }
+        },
+        "test": {
+            "reviews": 2991,
+            "percentage": 15.06,
+            "unique_products": 2727,
+            "sentiment_distribution": {
+                "Negative": 1266,
+                "Positive": 1128,
+                "Neutral": 597
+            }
+        }
+    },
+    "leakage_checks": {
+        "train_validation_product_overlap": 0,
+        "train_test_product_overlap": 0,
+        "validation_test_product_overlap": 0,
+        "train_validation_text_overlap": 0,
+        "train_test_text_overlap": 0,
+        "validation_test_text_overlap": 0,
+        "train_validation_id_overlap": 0,
+        "train_test_id_overlap": 0,
+        "validation_test_id_overlap": 0
+    },
+    "vectorizer": "TF-IDF",
+    "vectorizer_fit_dataset": "Training only",
+    "vocabulary_size": 30000,
+    "ngram_range": [
+        1,
+        2
+    ],
+    "feature_statistics": {
+        "train": {
+            "rows": 13838,
+            "columns": 30000,
+            "nonzero_elements": 1202695,
+            "density_percentage": 0.2897,
+            "sparsity_percentage": 99.7103,
+            "zero_feature_rows": 0
+        },
+        "validation": {
+            "rows": 3031,
+            "columns": 30000,
+            "nonzero_elements": 248973,
+            "density_percentage": 0.2738,
+            "sparsity_percentage": 99.7262,
+            "zero_feature_rows": 0
+        },
+        "test": {
+            "rows": 2991,
+            "columns": 30000,
+            "nonzero_elements": 253699,
+            "density_percentage": 0.2827,
+            "sparsity_percentage": 99.7173,
+            "zero_feature_rows": 0
+        }
+    },
+    "preprocessing_status": "COMPLETED",
+    "duration_minutes": 0.13
+}

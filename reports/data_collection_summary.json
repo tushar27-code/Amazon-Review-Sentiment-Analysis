@@ -1,0 +1,23 @@
+{
+    "dataset_source": "McAuley-Lab/Amazon-Reviews-2023",
+    "sampling_method": "Sequential streaming with sentiment quotas",
+    "target_reviews": 20000,
+    "collected_reviews": 20000,
+    "collection_status": "COMPLETED",
+    "unique_review_ids": 20000,
+    "unique_products": 18298,
+    "category_distribution": {
+        "All_Beauty": 4000,
+        "Electronics": 4000,
+        "Clothing_Shoes_and_Jewelry": 4000,
+        "Office_Products": 4000,
+        "Home_and_Kitchen": 4000
+    },
+    "sentiment_distribution": {
+        "Negative": 8000,
+        "Positive": 8000,
+        "Neutral": 4000
+    },
+    "collection_duration_minutes": 0.46,
+    "output_file": "C:\\projects\\amazon_review_sentiment_analysis\\data\\raw\\amazon_reviews_raw.csv"
+}
